@@ -1,5 +1,7 @@
 # 12 december 19
 
+Talked about Superbadge progress and challenges in the last project:
+
 Bailey:
 Finished superbadge.
 Had some issues with git/github and deploying to orgs.
