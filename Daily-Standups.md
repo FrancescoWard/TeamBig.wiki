@@ -47,23 +47,23 @@ Agenda today should be to look at GitHub, assign tasks, assign story points, re-
 ## 2:01 to 2:06 PM
 
 ### Bailey: 
-Hosted an optional meeting yesterday
-Created objects and relationships and fields we needed, pushed to GitHub
-Today: practice GitHub and SFDX sync, assign tasks
-We should incorporate more teamwork on the next Superbadge
+Hosted an optional meeting yesterday.
+Created objects and relationships and fields we needed, pushed to GitHub.
+Today: practice GitHub and SFDX sync, assign tasks.
+We should incorporate more teamwork on the next Superbadge.
 
 ### Francesco:
-Yesterday I worked on Superbadge, completed it 
-Met with Bailey and Tyler, tried to work with GitHub and org but ran into issues
-Started on communities
+Yesterday I worked on Superbadge, completed it.
+Met with Bailey and Tyler, tried to work with GitHub and org but ran into issues.
+Started on communities.
 
 ### Brady:
-Worked on Superbadge (challenge 7) and About Me
-Didn't go to meeting
+Worked on Superbadge (challenge 7) and About Me.
+Didn't go to meeting.
 
 ### Tyler:
-Worked on Superbadge (challenge 5)
-Went to meeting, worked with org
+Worked on Superbadge (challenge 5).
+Went to meeting, worked with org.
 
 ### Sabir:
-Worked on Superbadge (challenge 5) and About Me
+Worked on Superbadge (challenge 5) and About Me.
