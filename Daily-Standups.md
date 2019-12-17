@@ -67,3 +67,31 @@ Went to meeting, worked with org.
 
 ### Sabir:
 Worked on Superbadge (challenge 5) and About Me.
+
+# 17 December 2019
+## 2:58 to 3:06 PM
+
+### Bailey:
+Working on new superbadge.
+We're still working on Github.
+We need to work on the presentation, get an outline, assign slides, have it done by Thursday.
+For today: connect to the GitHub, run the project in your own org, two people work on wireframes.
+
+### Francesco:
+Working on new superbadge.
+Working on Github integration.
+Thinking about presentation.
+
+### Brady:
+Working on new superbadge.
+Building a shareable org tag by tag in the manifest.
+Currently I have Bailey's schema, basic org/security/sharing settings, and two record types (assigned as defaults to community users) working and shareable.
+
+### Tyler:
+Working on new superbadge.
+Researching the individual presentation.
+
+### Sabir:
+Working on new superbadge.
+Researching the individual presentation.
+Working on About Me page to hone skills.
