@@ -80,7 +80,7 @@ For today: connect to the GitHub, run the project in your own org, two people wo
 ### Francesco:
 Working on new superbadge.
 Working on Github integration.
-Thinking about presentation.
+Researching the group presentation.
 
 ### Brady:
 Working on new superbadge.
