@@ -95,3 +95,30 @@ Researching the individual presentation.
 Working on new superbadge.
 Researching the individual presentation.
 Working on About Me page to hone skills.
+
+# Standup 12/18
+## 3:02 to 3:08 PM
+
+### Bailey:
+
+We got Github set up for everyone.
+We made a couple wireframes on the whiteboard.
+I made a base outline for our presentation on Monday with Google Slides.
+We should meet as a group to discuss wireframes and rehearse our presentation.
+
+### Francesco:
+
+I unlocked the Data Integration Superbadge.
+I worked on my presentation which went all right.
+I took a look at our group presentation.
+I took a look at Bailey's wireframes.
+
+### Brady:
+
+I unlocked the Data Integration Superbadge.
+I worked on our SFDX org.  Now it should be deploy-ready to anyone's org as long as they manually enable communities first.
+
+### Sabir:
+
+I worked on my presentation which went all right.
+I took a look at Bailey's wireframes.
