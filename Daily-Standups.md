@@ -96,7 +96,7 @@ Working on new superbadge.
 Researching the individual presentation.
 Working on About Me page to hone skills.
 
-# Standup 12/18
+# 18 December 2019
 ## 3:02 to 3:08 PM
 
 ### Bailey:
@@ -122,3 +122,21 @@ I worked on our SFDX org.  Now it should be deploy-ready to anyone's org as long
 
 I worked on my presentation which went all right.
 I took a look at Bailey's wireframes.
+
+# 19 December 2019
+## 9:06 to 9:14 AM
+
+### Bailey:
+I worked on my slide for the presentations.  Did a small badge on it.  Shouldn't be too bad.
+I made an agenda for my client meeting today.  Feel free to ask questions on the discord.
+Right now working on a title card for Customer.  Once I'm done that, I'll start on doctor search.
+Around 11:30 we should work on rehearsing the presentation.
+
+### Francesco:
+I prepared the slide for my presentation.  It'll have to be more developed as time goes on.
+Today I started with the doctor page on the community for my own org.
+
+### Brady:
+I'm working with GitHub synchronization.
+Now, it transfers community pages/networks, but you have to manually make one with the right name.
+I haven't made my slide any more robust or researched it.
