@@ -140,3 +140,15 @@ Today I started with the doctor page on the community for my own org.
 I'm working with GitHub synchronization.
 Now, it transfers community pages/networks, but you have to manually make one with the right name.
 I haven't made my slide any more robust or researched it.
+
+#20 December 2019
+## 11:15 to 11:25 AM
+### Bailey:
+started on the customer sideo of things making aura components. VIew appts page, + title card + booking an appointment,since Francesco got data factory done I can stat debugging/testing it. Had a client meeting yesterday.
+
+### Sabir:
+worked a bit on group presentation, REST part is ok, worked on focus on force test and imporved results. Worked on superbadge a bit. 
+
+### Francesco:
+Unlocked superbadge, focus on force test, test data factory.
+
