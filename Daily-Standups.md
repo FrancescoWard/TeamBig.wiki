@@ -141,7 +141,7 @@ I'm working with GitHub synchronization.
 Now, it transfers community pages/networks, but you have to manually make one with the right name.
 I haven't made my slide any more robust or researched it.
 
-#20 December 2019
+# 20 December 2019
 ## 11:15 to 11:25 AM
 ### Bailey:
 Started on the customer side of things making Aura components. View appts. page + title card + booking an appointment. Will start debugging/testing data factory. Had a client meeting yesterday.
