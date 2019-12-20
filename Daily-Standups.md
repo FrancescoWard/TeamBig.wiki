@@ -144,11 +144,11 @@ I haven't made my slide any more robust or researched it.
 #20 December 2019
 ## 11:15 to 11:25 AM
 ### Bailey:
-started on the customer sideo of things making aura components. VIew appts page, + title card + booking an appointment,since Francesco got data factory done I can stat debugging/testing it. Had a client meeting yesterday.
+Started on the customer side of things making Aura components. View appts. page + title card + booking an appointment. Will start debugging/testing data factory. Had a client meeting yesterday.
 
 ### Sabir:
-worked a bit on group presentation, REST part is ok, worked on focus on force test and imporved results. Worked on superbadge a bit. 
+Worked a bit on group presentation, Worked on focus-on-force test and improved results. Worked on Superbadge a bit. 
 
 ### Francesco:
-Unlocked superbadge, focus on force test, test data factory.
+Unlocked Superbadge, focus-on-force test, test data factory.
 
