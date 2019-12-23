@@ -152,3 +152,29 @@ Worked a bit on group presentation, Worked on focus-on-force test and improved r
 ### Francesco:
 Unlocked Superbadge, focus-on-force test, test data factory.
 
+# December 23, 2019
+## 1:38 to 1:53 PM
+
+### Bailey:
+After some conversation and experimentation on Friday, we removed the junction object and created two relationships (one master-detail and one lookup) from Appointment to Contact.
+We ran into some problems deploying it but solved them over the weekend.
+We fixed some stuff on Github.  We moved bradys-org-w-one-community to Master, removed Master, and shuffled branches.
+I manually put our changes into Sabir's org.  Today we should put in the updated stuff.
+I worked on our presentation.
+
+### Francesco:
+I made a Data Factory class and deployed Bailey's update branch to my own org and updated it.
+I made a test for Data Factory and got 96% code coverage.
+The factory creates contacts and connects them to our account and to appointments but no residences yet.
+
+### Brady:
+
+I was missing on Friday, but this morning I integrated Bailey's and Francesco's changes to a new branch and made it deploy in my org without complaints.
+I moved my garbage to branch brady.  It's the most up to date branch.  We can start deleting old branches.
+I prepared my slides in the presentation.
+
+### Sabir:
+
+I unlocked the Superbadge.
+I worked on the Superbadge and researched/prepared my part of the presentation.
+I had trouble finding custom stuff but found one example.
