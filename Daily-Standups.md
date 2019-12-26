@@ -178,3 +178,41 @@ I prepared my slides in the presentation.
 I unlocked the Superbadge.
 I worked on the Superbadge and researched/prepared my part of the presentation.
 I had trouble finding custom stuff but found one example.
+
+# December 24, 2019
+## 8:44 to 8:46 AM
+
+### Bailey:
+I made a new Google Doc for our presentation.  After the standup, we can split up topics.
+Nothing else since last standup.
+
+### Francesco:
+I worked on finishing the test and data factory.
+Making slow and steady progress on the Superbadge but stuck on the first challenge.
+
+### Brady:
+I'm working on the Superbadge.  I'm on challenge 3.
+
+### Sabir:
+I worked on the Superbadge and prepared for the fourth exam.
+
+# December 26, 2019
+## 8:32 to 8:38 AM
+
+### Bailey:
+Me and Francesco were working on doctor search page for the customer.
+Today we'll keep the same groups to work on doctor and customer experience.
+At some point I'll delegate someone to work on surveys.
+We should also work on the presentation.
+
+### Francesco:
+I worked with Bailey on the doctor search page for the customer.  We did paired programming and made progress.
+Yesterday I worked a bit on the superbadge.
+
+### Brady:
+I worked with Sabir on the Lightning page for doctor.  We have full appointment-view functionality, we just have to code the button clicks.
+I haven't worked on my part of the presentation yet; I'm going to get it done today.
+
+### Sabir:
+I worked on my slide in the presentation.  I got all my information, I'm just making sure my slide is simpler than last week.
+I worked on the Superbadge.  I'm on challenge 4.
