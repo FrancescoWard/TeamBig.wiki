@@ -5,3 +5,4 @@ added custom Objects, fields, and Relationships
 changed our ERD: Contact to Appointment is 1 to M
 
 **December 23rd**
+Merging Progress
