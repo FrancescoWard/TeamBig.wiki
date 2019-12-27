@@ -216,3 +216,29 @@ I haven't worked on my part of the presentation yet; I'm going to get it done to
 ### Sabir:
 I worked on my slide in the presentation.  I got all my information, I'm just making sure my slide is simpler than last week.
 I worked on the Superbadge.  I'm on challenge 4.
+
+# December 27, 2019
+## 9:14 to 9:23 AM
+
+### Bailey:
+Me and Francesco made good progress on the doctor search and then passed our page off to Sabir.
+I made the app for the internal requirements and pushed.
+I tested out making community users.  It seems pretty straightforward.
+I made layouts for the different users; if you're a doctor, you can only be enabled as a partner, and if you're a customer, you can only be enabled as a customer.
+I haven't done much work on the presentation.  We should set some time aside for that today.
+
+### Francesco:
+I worked with Bailey on the Lightning pages and Apex controllers.  Was on the driver's side a bit, then pushed.
+I looked at reports for the rest of the day.  Finding some snags.
+Haven't worked on the presentation or superbadge.  I'm on the fourth challenge.
+
+### Brady:
+I built the doctor's home page, with some help from Sabir.  I'm letting Sabir add some buttons to filter the apppointments by status.
+I worked on the data factory and added some test classes.
+I didn't work on the presentation or superbadge.
+
+### Sabir:
+I worked with Brady on the component.  I've looked at Bailey's branch but not Brady's.
+Having some trouble with Bailey's page--can't find the Apex controller, etc.
+I also worked on the Superbadge.  I'm on challenge 6.
+I collected sources for the presentation.
