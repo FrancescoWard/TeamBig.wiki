@@ -6,3 +6,6 @@ changed our ERD: Contact to Appointment is 1 to M
 
 **December 23rd**
 Merging Progress
+
+**December 27th**
+Created Internal App, Custom Page Layouts, and Aura Components
