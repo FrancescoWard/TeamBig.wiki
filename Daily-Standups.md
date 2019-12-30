@@ -242,3 +242,31 @@ I worked with Brady on the component.  I've looked at Bailey's branch but not Br
 Having some trouble with Bailey's page--can't find the Apex controller, etc.
 I also worked on the Superbadge.  I'm on challenge 6.
 I collected sources for the presentation.
+
+# December 30, 2019
+## 8:57 to 9:08 AM
+
+### Bailey:
+We made a lot of good progress on the project.
+I worked on forums and searching through forums.
+Made some dashboards.
+Working on the customer components again.
+Tonight we can tinker with some stuff and make things better.
+Brought test coverage up to 68%.  We can cut some useless classes to bump up to 75%.
+
+### Francesco:
+I worked on the book appointment component for Project 2.
+Also made some reports and dashboards.
+Can't get it in the metadata--will use Workbench to see the name.
+
+### Brady:
+I finished the appointment list component for the doctor list and built the doctor community page.
+I tweaked the customer components and arranged them in Builder.
+Started working with surveys but hit some roadblocks deploying them in SFDX.
+Made some test classes and resource classes.
+Prepared my part of the presentation, but I want us to clean it up and rehearse it again.
+
+### Sabir:
+Worked on the Doctor Search component for Customer.
+Hit some bugs and roadblocks, but Francesco and the team helped fix it.
+Read through the book on Lightning and Aura components.
