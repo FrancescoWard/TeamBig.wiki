@@ -9,3 +9,6 @@ Merging Progress
 
 **December 27th**
 Created Internal App, Custom Page Layouts, and Aura Components
+
+**December 30th**
+Final changes including community pages and test classes
